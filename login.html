@@ -1,0 +1,31 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - FixNear</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>FixNear</h1>
+        <a href="index.html">Home</a>
+    </header>
+    <main>
+        <h2>Welcome Back</h2>
+        <form id="loginForm">
+            <label for="email">Email:</label>
+            <input type="email" id="email" required>
+            <br><br>
+            <label for="password">Password:</label>
+            <input type="password" id="password" required>
+            <br><br>
+            <button type="submit" id="loginButton">Login</button>
+            <p id="loginMessage" role="status" aria-live="polite"></p>
+        </form>
+        <p>New student? <a href="register.html">Create Account</a></p>
+    </main>
+    <script type="module" src="js/login.js"></script>
+</body>
+</html>

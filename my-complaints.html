@@ -1,0 +1,43 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>My Complaints - FixNear</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<h1>FixNear</h1>
+<nav>
+<a href="student-dashboard.html">Dashboard</a>
+<a href="report-issue.html">Report Issue</a>
+<a href="my-complaints.html">My Complaints</a>
+<button type="button" id="logoutBtn">Logout</button>
+</nav>
+</header>
+<main hidden>
+<h2>My Complaints</h2>
+<p id="complaintMessage">Loading complaints...</p>
+<table border="1">
+<thead>
+<tr>
+<th>Complaint ID</th>
+<th>Title</th>
+<th>Category</th>
+<th>Location</th>
+<th>Date</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody id="myComplaintsBody"></tbody>
+</table>
+</main>
+<footer>
+<p>FixNear Student Portal</p>
+</footer>
+<script type="module" src="js/my-complaints.js"></script>
+<script type="module" src="js/logout.js"></script>
+</body>
+</html>

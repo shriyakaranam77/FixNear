@@ -1,0 +1,53 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Report Issue - FixNear</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <header>
+        <h1>FixNear</h1>
+        <nav>
+            <a href="student-dashboard.html">Dashboard</a>
+            <a href="my-complaints.html">My Complaints</a>
+            <button type="button" id="logoutBtn">Logout</button>
+        </nav>
+    </header>
+    <main>
+        <h2>Report a Campus Issue</h2>
+        <p>Provide accurate information about the problem.</p>
+        <form id="complaintForm">
+            <label for="title">Complaint Title:</label>
+            <input type="text" id="title" placeholder="Enter issue title" maxlength="100" required>
+            <br><br>
+            <label for="category">Category:</label>
+            <select id="category" required>
+                <option value="">Select Category</option>
+                <option value="Electrical">Electrical</option>
+                <option value="Plumbing">Plumbing</option>
+                <option value="Cleaning">Cleaning</option>
+                <option value="Infrastructure">Infrastructure</option>
+                <option value="Internet">Internet/Wi-Fi</option>
+                <option value="Other">Other</option>
+            </select>
+            <br><br>
+            <label for="location">Location:</label>
+            <input type="text" id="location" placeholder="Block, room number or area" maxlength="150" required>
+            <br><br>
+            <label for="description">Description:</label>
+            <textarea id="description" rows="5" maxlength="2000" placeholder="Describe the issue..." required></textarea>
+            <br><br>
+            <label for="image">Upload Photograph:</label>
+            <input type="file" id="image" accept="image/png,image/jpeg,image/webp">
+            <br><br>
+            <button type="submit" id="submitBtn">Submit Complaint</button>
+            <p id="complaintMessage" role="status" aria-live="polite"></p>
+        </form>
+    </main>
+    <script type="module" src="js/report-issue.js"></script>
+    <script type="module" src="js/logout.js"></script>
+</body>
+</html>

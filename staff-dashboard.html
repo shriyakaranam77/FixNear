@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Maintenance Dashboard - FixNear</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<header>
+<h1>FixNear - Maintenance Portal</h1>
+<nav>
+<button type="button" id="logoutBtn">Logout</button>
+</nav>
+</header>
+<main hidden>
+<h2>Maintenance Dashboard</h2>
+<p id="staffName">Welcome!</p>
+<section>
+<h3>Total Complaints: <span id="totalComplaints">0</span></h3>
+<h3>Pending: <span id="pendingComplaints">0</span></h3>
+<h3>In Progress: <span id="progressComplaints">0</span></h3>
+<h3>Resolved: <span id="resolvedComplaints">0</span></h3>
+</section>
+<h2>All Student Complaints</h2>
+<input type="text" id="searchComplaint" placeholder="Search by ID, title or student name">
+<select id="filterStatus">
+<option value="All">All Complaints</option>
+<option value="Pending">Pending</option>
+<option value="In Progress">In Progress</option>
+<option value="Resolved">Resolved</option>
+</select>
+<p id="complaintMessage">Loading complaints...</p>
+<table border="1">
+<thead>
+<tr>
+<th>Complaint ID</th>
+<th>Student</th>
+<th>Title</th>
+<th>Category</th>
+<th>Location</th>
+<th>Status</th>
+<th>Update Status</th>
+<th>Details</th>
+</tr>
+</thead>
+<tbody id="complaintsBody"></tbody>
+</table>
+<div id="detailsModal" class="modal" hidden>
+    <div class="modal-content">
+        <button type="button" id="closeModal">Close</button>
+        <h2>Complaint Details</h2>
+        <div id="detailsContent"></div>
+    </div>
+</div>
+</main>
+<footer>
+<p>FixNear Maintenance Portal</p>
+</footer>
+<script type="module" src="js/staff-dashboard.js"></script>
+<script type="module" src="js/logout.js"></script>
+</body>
+</html>
